@@ -1,0 +1,192 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    }
+nav ul li {
+  margin-left: 20px;
+  position: relative;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 25px;
+  background: #333;
+  padding: 10px;
+  border-radius: 5px;
+}
+.dropdown-menu li {
+  margin: 5px 0;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+/* Iconos */
+.social {
+    display: flex;
+    gap: 14px;
+}
+
+.icon {
+    width: 28px;
+    height: 28px;
+    filter: invert(1);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.icon:hover {
+    transform: scale(1.15);
+    opacity: 0.8;
+}
+
+/* Tarjetas */
+.card {
+  background: #18181b;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px #000;
+}
+
+/* Animaciones */
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mantener footer abajo */
+html,
+body {
+  height: 100%;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Mostrar menú siempre debajo en ordenador */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #333;
+  padding: 10px;
+  border-radius: 5px;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Movil */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+  .dropdown-menu {
+    position: static;
+    display: none;
+  }
+  .dropdown:active .dropdown-menu {
+    display: block;
+  }
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 50px;
+}
+
+/* MODO OSCURO POR DEFECTO */
+:root {
+  --bg: #0d0d0d;
+  --text: #ffffff;
+}
+
+.light-mode {
+  --bg: #ffffff;
+  --text: #111111;
+}
+
+/* APLICAR COLORES A TODA LA WEB */
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* BOTÓN */
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--text);
+  color: var(--bg);
+  transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* MOSTRAR/OCULTAR ICONOS */
+.sun {
+  display: none;
+}
+
+.light-mode .sun {
+  display: inline;
+}
+
+.light-mode .moon {
+  display: none;
+}
+
+.instagram {
+  background-image: url("icons/instagram-blanco.svg");
+}
+ul, ol {
+    margin-left: 0;
+    padding-left: 20px;
+    list-style-position: inside;
+}
