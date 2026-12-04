@@ -1,162 +1,77 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Servidor</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #000000;
-      --text: #ffffff;
-      --muted: #ffffff;
-      --border: #ffffff;
-      --accent: #2563eb;
-      --card: #18181b;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover { text-decoration: underline; }
-
-    header {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-    }
-
-    nav ul {
-      list-style: none;
-      display: inline-flex;
-      gap: 1.5rem;
-      margin-top: 1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem 4rem;
-    }
-
-    .intro {
-      margin-bottom: 3rem;
-    }
-
-    .intro h2 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-    }
-
-    .intro p {
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    section { margin-bottom: 2.5rem; }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-    }
-
-    section h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-
-    section h4 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-top: 1.2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    ul { margin: 0.75rem 0 0.75rem 1.2rem; }
-
-    ul li { margin-bottom: 0.4rem; }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 { font-size: 2.2rem; }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi servidor privado con Raspberry Pi: arquitectura, servicios Docker, acceso por VPN, automatización, aprendizajes y próximos pasos.">
+  <title>Mi servidor privado | Izan Gomis</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-    <h1>Mi Portafolio</h1>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-      </ul>
-    </nav>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="../index.html" aria-label="Izan, inicio"><span class="brand-mark" aria-hidden="true">ig.</span> Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="../index.html#proyectos" aria-current="location">Proyectos</a><a href="../index.html#sobre-mi">Sobre mí</a><a class="nav-contact" href="../index.html#contacto">Contacto</a></nav>
   </header>
-
-  <main>
-    <h1>Aquí iré publicando actualizaciones de mi servidor</h1>
-    <p>Tengo una raspberry Pi 4 model B (6Gb Ram) lo tengo corriendo un ubuntu server el cual voy configurando servicios autohosteados para uso privada</p>
-    <br>
-    <div class="card">
-        <h3>Jupyter + problemas de red</h3>
-        <p>Instalación y configuración de Jupyter Notebook, incluyendo solución de problemas de red de la propia Raspberry Pi.</p>
-        <a href="proyecto4.html" class="btn-proyectos">Ver Proyectos</a>
+  <main id="contenido" class="detail-main server-main">
+    <a class="breadcrumb" href="../index.html#proyectos">Volver a los proyectos</a>
+    <div class="intro">
+      <h1>Mi servidor privado</h1>
+      <p>Un entorno privado sobre Raspberry Pi 4 donde organizo servicios que utilizo, automatizo tareas y aprendo a administrar sistemas resolviendo problemas reales.</p>
+      <ul class="tags"><li>Raspberry Pi OS Lite</li><li>Docker Compose</li><li>WireGuard</li><li>Python</li><li>Linux</li></ul>
     </div>
-    <br>
-    <div class="card">
-        <h3>AdGuard</h3>
-        <p>Instalación de AdGuard Home en una Raspberry Pi para bloquear anuncios y rastreadores a nivel de red local.</p>
-        <a href="proyecto5.html" class="btn-proyectos">Ver Proyectos</a>
-    </div>
-    <br>
-    <div class="card">
-        <h3>VaultWarden</h3>
-        <p>Instalación de VaultWarden en una Raspberry Pi para gestionar contraseñas de forma autohospedada y segura con servidor proxy.</p>
-        <a href="proyecto6.html" class="btn-proyectos">Ver Proyectos</a>
-    </div>
+    <nav class="section-nav" aria-label="Apartados del servidor"><a href="#arquitectura">Organización</a><a href="#servicios">Servicios</a><a href="#automatizacion">Automatización</a><a href="#aprendizajes">Aprendizajes</a><a href="#proximos-pasos">Próximos pasos</a></nav>
+    <section class="server-intro" aria-labelledby="objetivo">
+      <h2 id="objetivo">Para qué lo uso</h2>
+      <p>Mi objetivo es tener un espacio de uso personal para gestionar datos, repositorios y herramientas, y entender todo lo que hay detrás: red, almacenamiento, permisos, disponibilidad y mantenimiento.</p>
+      <p>El proyecto empezó con servicios en Ubuntu Server y evolucionó hacia una instalación de Raspberry Pi OS Lite de 64 bits. Antes del cambio preparé copias de la configuración y de los datos, comprobé los archivos y restauré los servicios en una estructura más organizada.</p>
+    </section>
+    <section id="arquitectura" class="card" aria-labelledby="architecture-title"><h2 id="architecture-title">Cómo lo tengo organizado</h2>
+      <p>Uso Ethernet para la conexión del servidor y NetworkManager para gestionar la red. Docker Compose define los servicios y sus volúmenes persistentes; systemd se encarga de los procesos auxiliares y cron de las tareas programadas.</p>
+      <div class="architecture">
+        <div><h3>Acceso desde mis dispositivos</h3><p>La red local y la VPN WireGuard forman la base del acceso privado. Para conectarme desde fuera de casa, utilizo el túnel VPN y compruebo tanto la conectividad como la resolución DNS.</p></div>
+        <div><h3>Red y entrada a los servicios</h3><p>AdGuard Home centraliza el DNS y el filtrado. Nginx Proxy Manager organiza el acceso web a los servicios. He trabajado con nombres locales y con certificados HTTPS en las etapas del proyecto que los necesitaban.</p></div>
+        <div><h3>Aplicaciones y datos persistentes</h3><p>Cada servicio tiene su configuración y sus datos organizados por separado. Los volúmenes conservan la información cuando se recrean los contenedores y facilitan preparar copias de seguridad.</p></div>
+        <div><h3>Operación y mantenimiento</h3><p>La monitorización, las copias programadas y las notificaciones me ayudan a comprobar el estado del entorno y detectar incidencias sin revisar cada aplicación manualmente.</p></div>
+      </div>
+    </section>
+    <section id="servicios" aria-labelledby="services-title">
+      <div class="server-section-heading"><h2 id="services-title">Servicios instalados</h2><p>La configuración documentada reúne estas herramientas. Cada una cubre una necesidad concreta dentro del entorno privado.</p></div>
+      <div class="server-grid">
+        <article class="card"><span class="service-type">Red y privacidad</span><h3>AdGuard Home</h3><p>Resolución DNS y filtrado de publicidad y rastreadores en la red. He configurado su despliegue en Docker y ajustado la comprobación de salud al servicio ya instalado.</p><a class="project-link" href="proyecto5.html">Leer la experiencia con AdGuard</a></article>
+        <article class="card"><span class="service-type">Acceso web</span><h3>Nginx Proxy Manager</h3><p>Organización del acceso a las aplicaciones a través de un proxy inverso. La restauración de su base de datos me enseñó a distinguir entre la configuración inicial y el estado que conserva un servicio.</p></article>
+        <article class="card"><span class="service-type">Datos personales</span><h3>Vaultwarden</h3><p>Gestión de contraseñas autohospedada. He trabajado con persistencia, acceso desde mis dispositivos y copias de los datos, además del despliegue con proxy inverso.</p><a class="project-link" href="proyecto6.html">Leer el despliegue inicial</a></article>
+        <article class="card"><span class="service-type">Desarrollo</span><h3>Gitea</h3><p>Un servidor Git privado para mis repositorios. Elegí una solución ajustada a los recursos de la Raspberry Pi, con almacenamiento persistente, acceso por VPN y uso de Git mediante SSH.</p></article>
+        <article class="card"><span class="service-type">Supervisión</span><h3>Uptime Kuma y Homer</h3><p>Uptime Kuma permite supervisar la disponibilidad de los servicios. Homer reúne sus accesos en un panel para que el uso diario del servidor sea más cómodo.</p></article>
+        <article class="card"><span class="service-type">Persistencia</span><h3>CouchDB</h3><p>Una base de datos autohospedada con configuración y datos persistentes. He comprobado sus montajes reales para documentar dónde se almacena la información.</p></article>
+      </div>
+    </section>
+    <section id="automatizacion" class="card" aria-labelledby="automation-title"><h2 id="automation-title">Automatización con Python, scripts y systemd</h2>
+      <p>Migré las notificaciones y el control interactivo de Telegram a Discord tras encontrar problemas de conectividad. Separé los avisos automáticos del bot que recibe las acciones de administración.</p>
+      <ul><li><strong>Notificaciones:</strong> avisos de arranque y del resultado de las copias de seguridad.</li><li><strong>Bot de administración:</strong> consulta del estado y control de un conjunto definido de contenedores mediante comandos slash.</li><li><strong>Gestión de procesos:</strong> servicios de systemd para arrancar los componentes y reiniciar el bot si falla.</li><li><strong>Apagado y reinicio:</strong> un servicio auxiliar recibe únicamente acciones predefinidas a través de un socket local, sin interpretar comandos arbitrarios.</li></ul>
+      <p>Esta separación me ha permitido trabajar con validación de entradas, comunicación entre procesos y permisos. La revisión de privilegios del bot sigue siendo una mejora pendiente.</p>
+    </section>
+    <section class="card" aria-labelledby="maintenance-title"><h2 id="maintenance-title">Copias, recursos y mantenimiento</h2>
+      <p>He preparado copias diarias con rotación para limitar el espacio ocupado. En los servicios incluidos en la rutina que requieren consistencia de datos, detengo los contenedores antes de copiar y los vuelvo a iniciar después.</p>
+      <p>También he limitado los logs de Docker y journald, y he trabajado con almacenamiento temporal en RAM para reducir escrituras en la tarjeta. La documentación recoge errores, soluciones y tareas de revisión para poder reconstruir cómo llegué a la configuración actual.</p>
+      <p>En la parte de acceso he configurado SSH, UFW y Fail2Ban. El diseño prioriza el uso privado y el acceso remoto por VPN; la revisión completa de seguridad forma parte de las siguientes mejoras.</p>
+    </section>
+    <section id="aprendizajes" aria-labelledby="learning-title">
+      <div class="server-section-heading"><h2 id="learning-title">Problemas que he ido resolviendo</h2></div>
+      <div class="learning-list">
+        <article><h3>Comprobar el servicio, no solo el contenedor</h3><p>Algunos contenedores aparecían como no saludables porque sus comprobaciones usaban un puerto distinto del que escuchaba la aplicación. Revisé el servicio y adapté las comprobaciones.</p></article>
+        <article><h3>Diagnosticar una VPN desde ambos extremos</h3><p>Un cliente parecía activado, pero no llegaba a establecer comunicación. Comparé el intercambio inicial y el tráfico con otro dispositivo y encontré una sección ausente en la configuración del cliente. Después probé el acceso desde fuera de casa.</p></article>
+        <article><h3>Entender la persistencia y las sesiones</h3><p>Restaurar una base de datos conserva su configuración previa. También tuve que revisar las cookies y el esquema HTTP/HTTPS al resolver un inicio de sesión que no se completaba en Gitea.</p></article>
+        <article><h3>Adaptar las herramientas al hardware</h3><p>No todo encaja igual en una Raspberry Pi. Retiré Watchtower tras problemas de compatibilidad y mantuve esa decisión documentada para revisar la estrategia de actualización.</p></article>
+      </div>
+    </section>
+    <section id="proximos-pasos" class="card roadmap" aria-labelledby="roadmap-title">
+      <span class="service-type">Planificado · pendiente de completar</span><h2 id="roadmap-title">Lo que tengo pendiente</h2>
+      <ul><li><strong>Revisar la seguridad:</strong> realizar una auditoría de la configuración y valorar un mayor aislamiento del bot respecto al control de Docker.</li><li><strong>Mejorar la administración:</strong> completar Portainer y Dozzle cuando quede resuelta la descarga de sus imágenes.</li><li><strong>Ordenar los accesos internos:</strong> ampliar los nombres locales para los servicios privados.</li><li><strong>Depurar las automatizaciones:</strong> revisar las referencias a servicios retirados y terminar de limpiar la migración de las notificaciones.</li><li><strong>Aclarar la disponibilidad:</strong> revisar la programación de apagado para que responda al uso y al horario que quiero para el servidor.</li></ul>
+    </section>
+    <section class="server-history" aria-labelledby="history-title"><h2 id="history-title">Las primeras etapas del laboratorio</h2><p>Antes de esta organización experimenté con almacenamiento familiar, Jupyter y configuración de red. Estas páginas cuentan esa parte del recorrido.</p><div class="actions"><a class="button secondary" href="proyecto1.html">Nube con Nextcloud</a><a class="button secondary" href="proyecto4.html">Jupyter y redes</a></div></section>
+    <div class="detail-contact"><p>También puedes ver mis otros proyectos o encontrarme en LinkedIn.</p><a class="text-link" href="https://www.linkedin.com/in/izan-gomis-107022368">LinkedIn</a></div>
   </main>
-
-  <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-  </footer>
-
+<footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="../index.html#proyectos">Todos los proyectos</a><a href="https://github.com/Igq4xyz">GitHub</a></div></footer>
 </body>
 </html>

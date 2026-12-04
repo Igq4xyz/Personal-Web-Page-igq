@@ -3,141 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto 4 · Jupyter y red</title>
+  <title>Redes y servicios en Raspberry Pi | Izan Gomis</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #000000;
-      --text: #ffffff;
-      --muted: #ffffff;
-      --border: #ffffff;
-      --accent: #2563eb;
-      --card: #18181b;
-      --code-bg: #373636;
-      --code-text: #ffffff;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    a:hover { text-decoration: underline; }
-
-    header {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-    }
-
-    nav ul {
-      list-style: none;
-      display: inline-flex;
-      gap: 1.5rem;
-      margin-top: 1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem 4rem;
-    }
-
-    .intro { margin-bottom: 3rem; }
-
-    .intro h2 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-    }
-
-    .intro p { color: var(--muted); font-size: 1.05rem; }
-
-    section { margin-bottom: 2.5rem; }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-    }
-
-    section h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-
-    section p { margin-bottom: 0.75rem; }
-
-    code {
-      display: block;
-      background: var(--code-bg);
-      color: var(--code-text);
-      padding: 0.75rem 1rem;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      margin: 0.5rem 0 0.75rem;
-      overflow-x: auto;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 { font-size: 2.2rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Mi Portafolio</h1>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="../index.html" aria-label="Izan, inicio"><span class="brand-mark" aria-hidden="true">ig.</span> Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="../index.html#proyectos" aria-current="location">Proyectos</a><a href="../index.html#sobre-mi">Sobre mí</a><a class="nav-contact" href="../index.html#contacto">Contacto</a></nav>
   </header>
 
-  <main>
+  <main id="contenido" class="detail-main">
+    <a class="breadcrumb" href="../index.html#proyectos">Volver a los proyectos</a>
 
     <div class="intro">
-      <h2>Proyecto 4: Configuración avanzada de red y servicios</h2>
+      <p class="eyebrow">EVOLUCIÓN DEL LABORATORIO</p>
+      <h1>Redes y servicios en Raspberry Pi</h1>
       <p>Jupyter Server, doble interfaz de red y optimización en Raspberry Pi 4</p>
     </div>
 
     <section class="card">
-      <h3>Descripción general</h3>
+      <h2>Descripción general</h2>
       <p>
-        Durante las últimas semanas he realizado la configuración y optimización de una Raspberry Pi 4 (6 GB RAM)
+        Durante las últimas semanas he realizado la configuración y optimización de una Raspberry Pi 4
         utilizando Ubuntu Server 24.04 como sistema base. Ya que estoy más familiarizado con este SO para los servidores.
       </p>
     </section>
 
     <section class="card">
-      <h3>Implementación de doble interfaz de red y resolución de conflictos</h3>
+      <h2>Implementación de doble interfaz de red y resolución de conflictos</h2>
       <p>
         Uno de los objetivos principales del proyecto era habilitar una segunda interfaz de red adicional a la integrada
         en la Raspberry Pi. Durante la configuración inicial de Netplan surgió un error persistente:
@@ -155,19 +51,19 @@
     </section>
 
     <section class="card">
-      <h3>Despliegue de Jupyter Server</h3>
+      <h2>Despliegue de Jupyter Server</h2>
       <p>
         Una vez estabilizada la conectividad, configuré Jupyter Server como entorno web interactivo para ejecutar código,
         tomar notas técnicas y almacenar scripts de automatización.
       </p>
       <p>
-        El acceso se realiza mediante token o contraseña, consultable con:
+        El acceso se realiza mediante token o contraseña, definidos en la configuración privada del servicio.
       </p>
-      <code>cat /home/igq/.jupyter/jupyter_server_config.json</code>
+      <p>La configuración de acceso se mantiene en el servidor y no se incluye en el portfolio.</p>
     </section>
 
     <section class="card">
-      <h3>Migración de Nextcloud a almacenamiento externo</h3>
+      <h2>Migración de Nextcloud a almacenamiento externo</h2>
       <p>
         A la hora de levantar este proyecto debía hacerlo de manera manual diariamente con scrips y ejecutar el típico
         ./script.sh para que se levante, así que se me ocurió utilizar docker para migrar el Nextcloud y Jupyter.
@@ -182,11 +78,10 @@
       </p>
     </section>
 
+  <p class="note">Esta página documenta una etapa del proyecto. Consulta <a href="server.html">la organización actual de mi servidor</a> para conocer su evolución.</p>
   </main>
 
-  <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-  </footer>
+  <footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="../index.html#proyectos">Todos los proyectos</a><a href="https://github.com/Igq4xyz">GitHub</a></div></footer>
 
 </body>
 </html>

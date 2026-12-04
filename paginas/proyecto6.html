@@ -3,158 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto 6 · Portafolio</title>
+  <title>Gestión de contraseñas con Vaultwarden | Izan Gomis</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #000000;
-      --text: #ffffff;
-      --muted: #64748b;
-      --border: #ffffff;
-      --accent: #2563eb;
-      --card: #18181b;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    header {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-      margin-bottom: 0.5rem;
-    }
-
-    nav ul {
-      list-style: none;
-      display: inline-flex;
-      gap: 1.5rem;
-      margin-top: 1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem 4rem;
-    }
-
-    .intro {
-      margin-bottom: 3rem;
-    }
-
-    .intro h2 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-    }
-
-    .intro p {
-      font-size: 1.05rem;
-    }
-
-    section {
-      margin-bottom: 3rem;
-    }
-
-    section h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-
-    section h4 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    section p {
-      color: var(--text);
-      margin-bottom: 0.75rem;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-    }
-
-    ul {
-      margin: 1rem 0 1rem 1.2rem;
-    }
-
-    ul li {
-      margin-bottom: 0.4rem;
-      color: var(--text);
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 2.2rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Mi Portafolio</h1>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="../index.html" aria-label="Izan, inicio"><span class="brand-mark" aria-hidden="true">ig.</span> Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="../index.html#proyectos" aria-current="location">Proyectos</a><a href="../index.html#sobre-mi">Sobre mí</a><a class="nav-contact" href="../index.html#contacto">Contacto</a></nav>
   </header>
 
-  <main>
+  <main id="contenido" class="detail-main">
+    <a class="breadcrumb" href="../index.html#proyectos">Volver a los proyectos</a>
 
     <div class="intro">
-      <h2>Proyecto 6 - Implementación de VaultWarden en el servidor con Docker, dominio y servidor proxy</h2>
+      <p class="eyebrow">EVOLUCIÓN DEL LABORATORIO</p>
+      <h1>Gestión de contraseñas con Vaultwarden</h1>
     </div>
 
     <section class="card">
-      <h3>Descripción</h3>
+      <h2>Descripción</h2>
       <p>
         He lanzado VaultWarden en una Raspberry Pi como solución de gestión de contraseñas privadas y alojadas sin depender de plataformas externas.
         El proyecto está basado en la implementación mantenida por Dani García y está optimizado para arquitecturas ARM.
@@ -162,14 +32,14 @@
     </section>
 
     <section class="card">
-      <h3>Requisitos previos</h3>
+      <h2>Requisitos previos</h2>
 
-      <h4>Dominio o subdominio dinámico</h4>
+      <h3>Dominio o subdominio dinámico</h3>
       <p>Para este proyecto utilicé DuckDNS como proveedor DNS, creando un subdominio para asociarlo al servicio.</p>
       <p>Me aseguré de tener los puertos libres en el servidor y comprendí el funcionamiento del sistema mediante la documentación oficial.</p>
-      <a href="https://bitwarden.com/help/managing-items/" target="_blank">Documentación oficial de Bitwarden para auto almacenamiento</a>
+      <a href="https://bitwarden.com/help/managing-items/" target="_blank" rel="noopener noreferrer">Documentación oficial de Bitwarden para auto almacenamiento</a>
 
-      <h4>Reverse Proxy</h4>
+      <h3>Reverse Proxy</h3>
       <p>
         VaultWarden requiere HTTPS para garantizar la transmisión cifrada de datos. Al no disponer inicialmente de certificados,
         implementé un proxy inverso mediante Nginx Proxy Manager ejecutado en Docker.
@@ -178,7 +48,7 @@
     </section>
 
     <section class="card">
-      <h3>Despliegue</h3>
+      <h2>Despliegue</h2>
       <p>Creé los contenedores Docker:</p>
       <ul>
         <li>VaultWarden</li>
@@ -194,7 +64,7 @@
     </section>
 
     <section class="card">
-      <h3>Resultado</h3>
+      <h2>Resultado</h2>
       <p>
         VaultWarden se ejecuta de forma estable en la Raspberry Pi, protegido mediante cifrado TLS y accesible a través de un dominio externo.
         El sistema proporciona una solución local, segura y autosuficiente para la gestión de contraseñas sin depender de plataformas externas.
@@ -204,11 +74,10 @@
       </p>
     </section>
 
+  <p class="note">Esta página documenta una etapa del proyecto. Consulta <a href="server.html">la organización actual de mi servidor</a> para conocer su evolución.</p>
   </main>
 
- <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-  </footer>
+ <footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="../index.html#proyectos">Todos los proyectos</a><a href="https://github.com/Igq4xyz">GitHub</a></div></footer>
 
 </body>
 </html>

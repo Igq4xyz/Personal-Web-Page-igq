@@ -3,143 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto 3 · Página Web</title>
+  <title>Una web para Lavandería Osel | Izan Gomis</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #000000;
-      --text: #ffffff;
-      --muted: #ffffff;
-      --border: #ffffff;
-      --accent: #2563eb;
-      --card: #18181b;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover { text-decoration: underline; }
-
-    header {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-    }
-
-    nav ul {
-      list-style: none;
-      display: inline-flex;
-      gap: 1.5rem;
-      margin-top: 1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem 4rem;
-    }
-
-    .intro {
-      margin-bottom: 3rem;
-    }
-
-    .intro h2 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-    }
-
-    .intro p {
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    section { margin-bottom: 2.5rem; }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-    }
-
-    section h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-
-    section h4 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-top: 1.2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    ul { margin: 0.75rem 0 0.75rem 1.2rem; }
-
-    ul li { margin-bottom: 0.4rem; }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 { font-size: 2.2rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Mi Portafolio</h1>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="../index.html" aria-label="Izan, inicio"><span class="brand-mark" aria-hidden="true">ig.</span> Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="../index.html#proyectos" aria-current="location">Proyectos</a><a href="../index.html#sobre-mi">Sobre mí</a><a class="nav-contact" href="../index.html#contacto">Contacto</a></nav>
   </header>
 
-  <main>
+  <main id="contenido" class="detail-main">
+    <a class="breadcrumb" href="../index.html#proyectos">Volver a los proyectos</a>
 
     <div class="intro">
-      <h2>Proyecto 3: Lavandería Osel</h2>
+      <h1>Una web para Lavandería Osel</h1>
       <p>Desarrollo y despliegue de sitio web corporativo</p>
     </div>
 
     <section class="card">
-      <h3>Descripción del Proyecto</h3>
+      <h2>Descripción del Proyecto</h2>
       <p>
         A los 16 años completé el diseño, desarrollo y despliegue de una página web corporativa funcional para un negocio local.
         Durante el verano, una empresa de mi ciudad contactó conmigo para crear una plataforma profesional que presentara su actividad,
@@ -151,28 +36,28 @@
     </section>
 
     <section class="card">
-      <h3>Fases del Proyecto</h3>
+      <h2>Fases del Proyecto</h2>
 
-      <h4>1. Análisis y Toma de Requisitos</h4>
+      <h3>1. Análisis y Toma de Requisitos</h3>
       <ul>
         <li>Revisión del local.</li>
         <li>Recolección de fotografías y contenido visual.</li>
         <li>Identificación de necesidades: presentación corporativa, formulario de contacto, reseñas y acceso a WhatsApp.</li>
       </ul>
 
-      <h4>2. Diseño y Maquetación</h4>
+      <h3>2. Diseño y Maquetación</h3>
       <ul>
         <li>Diseño limpio con paleta azul y blanco, ya que estos son los colores de la empresa.</li>
         <li>Técnicas de visualización de Web para móvil, tablet y ordenadores.</li>
       </ul>
 
-      <h4>3. Desarrollo Técnico</h4>
+      <h3>3. Desarrollo Técnico</h3>
       <ul>
         <li>HTML, CSS y alguna herramienta externa como el mapa o las reseñas del local.</li>
         <li>Navegación intuitiva y componentes reutilizables</li>
       </ul>
 
-      <h4>4. Despliegue y Alojamiento</h4>
+      <h3>4. Despliegue y Alojamiento</h3>
       <ul>
         <li>Configuración de dominio y DNS del dominio como los archivos A y AAAA.</li>
       </ul>
@@ -187,9 +72,7 @@
 
   </main>
 
-  <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-  </footer>
+  <footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="../index.html#proyectos">Todos los proyectos</a><a href="https://github.com/Igq4xyz">GitHub</a></div></footer>
 
 </body>
 </html>

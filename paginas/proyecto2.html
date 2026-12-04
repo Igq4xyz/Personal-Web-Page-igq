@@ -3,158 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bot Telegram con IA · Portafolio</title>
+  <title>Un asistente de IA en Telegram | Izan Gomis</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #000000;
-      --text: #ffffff;
-      --muted: #ffffff;
-      --border: #ffffff;
-      --accent: #2563eb;
-      --card: #18181b;
-      --code-bg: #2a2a2b;
-      --code-text: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    header {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-    }
-
-    nav ul {
-      list-style: none;
-      display: inline-flex;
-      gap: 1.5rem;
-      margin-top: 1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem 4rem;
-    }
-
-    .intro {
-      margin-bottom: 3rem;
-    }
-
-    .intro h2 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-    }
-
-    .intro p {
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    section {
-      margin-bottom: 2.5rem;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-    }
-
-    section h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-
-    section p {
-      margin-bottom: 0.75rem;
-    }
-
-    ul {
-      margin: 1rem 0 1rem 1.2rem;
-    }
-
-    ul li {
-      margin-bottom: 0.4rem;
-    }
-
-    code {
-      display: block;
-      background: var(--code-bg);
-      color: var(--code-text);
-      padding: 0.75rem 1rem;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      margin-top: 0.5rem;
-      overflow-x: auto;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 2.2rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Mi Portafolio</h1>
-    <nav>
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="../index.html" aria-label="Izan, inicio"><span class="brand-mark" aria-hidden="true">ig.</span> Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="../index.html#proyectos" aria-current="location">Proyectos</a><a href="../index.html#sobre-mi">Sobre mí</a><a class="nav-contact" href="../index.html#contacto">Contacto</a></nav>
   </header>
 
-  <main>
+  <main id="contenido" class="detail-main">
+    <a class="breadcrumb" href="../index.html#proyectos">Volver a los proyectos</a>
 
     <div class="intro">
-      <h2>Bot Telegram con IA</h2>
+      <h1>Un asistente de IA en Telegram</h1>
       <p>Implementación de un asistente de IA local mediante Ollama, Python y Telegram Bot</p>
     </div>
 
@@ -166,7 +31,7 @@
     </section>
 
     <section class="card">
-      <h3>1. Configuración del entorno y descarga del modelo</h3>
+      <h2>1. Configuración del entorno y descarga del modelo</h2>
       <p>
         Tras instalar Ollama en mi equipo, comencé a trabajar con su interfaz de comandos en PowerShell, además de probar la interfaz gráfica incluida.
         Para determinar qué modelo se ajustaba mejor al hardware de mi equipo, consulté recomendaciones y validé compatibilidad (VRAM, RAM y rendimiento esperado).
@@ -176,7 +41,7 @@
     </section>
 
     <section class="card">
-      <h3>2. Desarrollo del asistente personalizado con Python</h3>
+      <h2>2. Desarrollo del asistente personalizado con Python</h2>
       <p>
         Para extender el uso del modelo y convertirlo en un asistente real, creé un script en Python que actuaba como capa intermedia entre el usuario y Ollama.
         En este script definí:
@@ -192,7 +57,7 @@
     </section>
 
     <section class="card">
-      <h3>3. Integración con Telegram Bot</h3>
+      <h2>3. Integración con Telegram Bot</h2>
       <p>
         Como siguiente paso, integré el asistente con Telegram, permitiendo su uso desde cualquier dispositivo móvil.
         El flujo de trabajo fue:
@@ -217,9 +82,7 @@
 
   </main>
 
-  <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-  </footer>
+  <footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="../index.html#proyectos">Todos los proyectos</a><a href="https://github.com/Igq4xyz">GitHub</a></div></footer>
 
 </body>
 </html>

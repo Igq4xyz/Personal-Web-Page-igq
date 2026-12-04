@@ -1,74 +1,49 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio - Izan</title>
-    <link rel="stylesheet" href="paginas/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Izan Gomis. Estudiante de DAM y técnico en SMR: proyectos de desarrollo web, Python, Linux y servidores privados.">
+  <meta name="theme-color" content="#121212">
+  <title>Izan Gomis | Desarrollo y sistemas</title>
+  <link rel="stylesheet" href="paginas/style.css">
 </head>
-
 <body>
-
-    <header style="display:flex;align-items:center;justify-content:space-between;padding:80px;">
-        <h1>Mi Portafolio</h1>
-    </header>
-
-
-    <section class="hero" style="display:flex;align-items:center;justify-content:space-between;padding:80px;">
-        <div>
-            <h2 style="font-size:40px;margin:0;animation:fade 1s;">Hola, soy Izan, un apasionado de la informática, con un Grado Medio de momento y entusiasta de
-                aprender cosas nuevas.</h2>
-            <p style="opacity:0.8;animation:fade 1.4s; padding-right: 10px;">Soy Izan, un chaval de 17 años con muchas ganas de aprender y crecer en el mundo de la informática.
-                Actualmente estoy estudiando un Grado Medio de Técnico de SMR y me apasiona todo lo que se puede llegar a hacer con un solo ordenador. 
-                Por esta razón, he creado algunos de mis proyectos, para aprender y conocer sobre este mundo.
-            </p>
-            <p style="opacity:0.8;animation:fade 1.4s;"></p>
-
-
-            <div class="social" style="display:flex;gap:15px;margin:25px 0;animation:fade 1.6s;">
-                <a href="https://www.instagram.com/igq4xyz/?hl=en"><img src="icons/instagram-blanco.svg" width="28"></a>
-                <a href="https://github.com/Igq4xyz"><img src="icons/github-blanco.svg" width="28"></a>
-                <a href="https://www.linkedin.com/in/izan-gomis-107022368"><img src="icons/linkedin-blanco.svg" width="28"></a>
-                <a href="https://x.com/igq8sinmas"><img src="icons/x-blanco.svg" width="28"></a>
-                <a href="#"><img src="icons/arch-linux-white.svg" width="28"></a>
-            </div>
-        </div>
-
-
-        <img src="imagenes/Imagen-mia.jpeg" width="500"
-            style="border-radius:15px;filter:drop-shadow(0 0 20px #000);animation:fadeUp 1.4s;">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="index.html" aria-label="Izan, inicio">Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a class="nav-contact" href="#contacto">Contacto</a></nav>
+  </header>
+  <main id="contenido">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Hola, soy Izan.</h1>
+        <p class="hero-description">Me gusta la informática y aprender probando cosas por mi cuenta. Aquí voy compartiendo lo que hago: páginas web, algún proyecto con Python y los servicios que monto en mi servidor.</p>
+        <p class="hero-studies">Técnico en SMR <span aria-hidden="true">/</span> Estudiante de DAM</p>
+        <div class="actions"><a class="button primary" href="#proyectos">Ver mis proyectos</a><a class="button secondary" href="https://github.com/Igq4xyz">GitHub</a></div>
+      </div>
+      <aside class="profile-card" aria-label="Mi perfil">
+        <img class="portrait" src="imagenes/Imagen-mia.jpeg" width="200" height="200" alt="Retrato de Izan Gomis">
+        <div class="profile-info"><p class="profile-name">Izan Gomis</p><p>Estudiante de DAM · Técnico en SMR</p></div>
+        <div class="profile-bottom"><span>Mis proyectos en GitHub</span><a href="https://github.com/Igq4xyz" aria-label="Ver mi perfil de GitHub"><img src="icons/github-blanco.svg" width="24" height="24" alt=""></a></div>
+      </aside>
     </section>
-
-
-
-    <section id="proyectos" class="contenido" style="padding:60px;">
-        <h2 style="text-align:center;margin-bottom:40px;">Algunos de mis proyectos</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;">
-            <div class="card">
-                <h3>Nube Privada</h3>
-                <p>Como configuré una nube privada y local para almacenar y acceder a mis archivos de manera segura y privada.</p>
-                <a href="paginas/proyecto1.html" class="btn-proyectos">Ver Proyectos</a>
-            </div>
-            <div class="card">
-                <h3>Bot telegram con IA</h3>
-                <p>Como hice un bot de Telegram utilizando inteligencia artificial para usarlo como un Chat GPT local, lanzado desde mi ordenador.</p>
-                <a href="paginas/proyecto2.html" class="btn-proyectos">Ver Proyectos</a>
-            </div>
-            <div class="card">
-                <h3>Página Web</h3>
-                <p>Como programé una página web con Css y HTML para una empresa local.</p>
-                <a href="paginas/proyecto3.html" class="btn-proyectos">Ver Proyectos</a>
-            </div>
-            
-            <div class="card">
-                <h3> Servidor </h3>
-                <p>Los proyectos alojados en mi servidor</p>
-                <a href="paginas/server.html" class="btn-proyectos">Servidor</a>
-            </div>
-        </div>
-    <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-    </footer>
+    <div class="tech-strip container" aria-label="Tecnologías de mis proyectos"><span>Suelo trabajar con</span><ul><li>Python</li><li>HTML &amp; CSS</li><li>Linux</li><li>Docker</li><li>Git</li></ul></div>
+    <section id="proyectos" class="section container" aria-labelledby="projects-title">
+      <div class="section-heading"><h2 id="projects-title">Mis proyectos</h2><p>Algunas cosas que he ido haciendo.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top"><span class="project-icon" aria-hidden="true">&lt;/&gt;</span><span class="project-category">Desarrollo web</span></div><h3>Web de Lavandería Osel</h3><p>Hice una página web para una lavandería de mi ciudad. Me encargué del diseño, de programarla con HTML y CSS y de configurar el dominio.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>DNS</li></ul><a class="project-link" href="paginas/proyecto3.html">Ver proyecto<span class="sr-only"> de Lavandería Osel</span></a></article>
+        <article class="project-card"><div class="project-top"><span class="project-icon" aria-hidden="true">&gt;_</span><span class="project-category">Python e inteligencia artificial</span></div><h3>Bot de Telegram con IA</h3><p>Creé un bot con Python para hablar desde Telegram con un modelo de IA que se ejecuta en mi ordenador usando Ollama.</p><ul class="tags"><li>Python</li><li>Ollama</li><li>Telegram</li></ul><a class="project-link" href="paginas/proyecto2.html">Ver proyecto<span class="sr-only"> del bot de Telegram</span></a></article>
+        <article class="project-card"><div class="project-top"><span class="project-icon" aria-hidden="true">☁</span><span class="project-category">Almacenamiento privado</span></div><h3>Nube privada con Nextcloud</h3><p>Monté una nube con Nextcloud y Docker para guardar archivos y fotos de mi familia y acceder a ellos desde casa.</p><ul class="tags"><li>Nextcloud</li><li>Docker</li><li>Ubuntu Server</li></ul><a class="project-link" href="paginas/proyecto1.html">Ver proyecto<span class="sr-only"> de nube privada</span></a></article>
+        <article class="project-card server-card"><div class="project-top"><span class="project-icon" aria-hidden="true">▤</span><span class="project-category">Laboratorio doméstico</span></div><h3>Mi servidor en una Raspberry Pi</h3><p>En mi Raspberry Pi voy montando servicios para uso privado. Aquí explico cómo la tengo organizada, los problemas que he resuelto y lo que quiero añadir.</p><ul class="tags"><li>Raspberry Pi</li><li>Linux</li><li>Redes</li></ul><a class="project-link" href="paginas/server.html">Ver mi servidor</a></article>
+      </div>
+    </section>
+    <section id="sobre-mi" class="about section container" aria-labelledby="about-title">
+      <div><h2 id="about-title">Sobre mí</h2></div>
+      <div class="about-copy"><p>He terminado el Grado Medio de Sistemas Microinformáticos y Redes y ahora estudio Desarrollo de Aplicaciones Multiplataforma. Me interesa unir ambos mundos: crear aplicaciones y entender los sistemas que las hacen funcionar.</p><p>Aprendo poniendo en marcha proyectos, investigando los errores y documentando las soluciones. Busco una oportunidad para seguir creciendo, aportar lo que sé y aprender trabajando en equipo.</p><div class="about-facts"><div><h3>Desarrollo</h3><p>Web y programación con Python.</p></div><div><h3>Sistemas</h3><p>Linux, redes y servicios con Docker.</p></div></div></div>
+    </section>
+    <section id="contacto" class="contact container" aria-labelledby="contact-title"><div><h2 id="contact-title">Contacto</h2><p>Puedes escribirme por LinkedIn o ver más de lo que hago en GitHub.</p></div><div class="contact-links"><a class="text-link" href="https://www.linkedin.com/in/izan-gomis-107022368">LinkedIn</a><a class="text-link" href="https://github.com/Igq4xyz">GitHub</a></div></section>
+  </main>
+  <footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="https://github.com/Igq4xyz">GitHub</a><a href="https://www.linkedin.com/in/izan-gomis-107022368">LinkedIn</a><a href="https://www.instagram.com/igq4xyz/?hl=en" aria-label="Instagram"><img src="icons/instagram-blanco.svg" width="18" height="18" alt=""></a><a href="https://x.com/igq8sinmas" aria-label="X"><img src="icons/x-blanco.svg" width="18" height="18" alt=""></a></div></footer>
 </body>
 </html>

@@ -3,128 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto 5 · Adguard</title>
+  <title>Filtrado DNS con AdGuard Home | Izan Gomis</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #000000;
-      --text: #ffffff;
-      --muted: #ffffff;
-      --border: #ffffff;
-      --accent: #2563eb;
-      --card: #18181b;
-      --code-bg: #373636;
-      --code-text: #ffffff;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    a:hover { text-decoration: underline; }
-
-    header {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.04em;
-    }
-
-    nav ul {
-      list-style: none;
-      display: inline-flex;
-      gap: 1.5rem;
-      margin-top: 1rem;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 1.5rem 4rem;
-    }
-
-    .intro { margin-bottom: 3rem; }
-
-    .intro h2 {
-      font-size: 2rem;
-      font-weight: 600;
-      margin-bottom: 1rem;
-    }
-
-    .intro p { color: var(--muted); font-size: 1.05rem; }
-
-    section { margin-bottom: 2.5rem; }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.75rem;
-    }
-
-    section h3 {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-
-    section p { margin-bottom: 0.75rem; }
-
-    code {
-      display: block;
-      background: var(--code-bg);
-      color: var(--code-text);
-      padding: 0.75rem 1rem;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      margin: 0.5rem 0 0.75rem;
-      overflow-x: auto;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      header h1 { font-size: 2.2rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
   <body>
-    <header>
-      <h1>Mi Portafolio</h1>
-      <nav>
-        <ul>
-          <li><a href="../index.html">Inicio</a></li>
-        </ul>
-      </nav>
-    </header>
-  <main>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header container">
+    <a class="brand" href="../index.html" aria-label="Izan, inicio"><span class="brand-mark" aria-hidden="true">ig.</span> Izan Gomis</a>
+    <nav aria-label="Navegación principal"><a href="../index.html#proyectos" aria-current="location">Proyectos</a><a href="../index.html#sobre-mi">Sobre mí</a><a class="nav-contact" href="../index.html#contacto">Contacto</a></nav>
+  </header>
+  <main id="contenido" class="detail-main">
+    <a class="breadcrumb" href="../index.html#proyectos">Volver a los proyectos</a>
     <section class="intro">
-    <h2>Proyecto 5: AdGuard</h2>
-    <h3>
+    <h1>Filtrado DNS con AdGuard Home</h1>
+    <h2>
       Actualización técnica de mi proyecto de AdGuard en mi Raspberry Pi 4
-    </h3>
+    </h2>
     <p>
       Durante las últimas semanas he estado trabajando en la modernización, reorganización y implementando servicios
       de mi entorno doméstico basado en una placa ARM (Raspberry Pi 4).
@@ -134,7 +29,7 @@
   </section>
 
   <section>
-    <h3>Implementación de AdGuard Home</h3>
+    <h2>Implementación de AdGuard Home</h2>
     <div class="card">
       <p>
         Uno de los servicios más importantes que implementé fue AdGuard Home,
@@ -161,7 +56,7 @@
   </section>
 
   <section>
-    <h3>Diagnóstico del conflicto con systemd-resolved</h3>
+    <h2>Diagnóstico del conflicto con systemd-resolved</h2>
     <div class="card">
       <p>
         El problema estaba en el puerto 53, ocupado por systemd-resolved.
@@ -171,18 +66,17 @@
       <code>sudo ss -tulpn | grep 53</code>
       <p>
         Ambas mostraban que el puerto estaba siendo utilizado por el servicio DNS interno, así que deshabilité el
-        servicio del DNS interno y como DNS hice que apuntará a la 127.0.0.1 (la ip interna de cualquier dispositivo)
+        servicio del DNS interno y como DNS hice que apuntará a la la dirección de bucle local del propio servidor
         así conseguía que el servidor se use así mismo para navegar por internet. Viendo el uso del servidor con 
         Netdata o htop, me marcaba que no se llega a usar ni un 50% de la memoria y no llega a un 20% de la CPU y
         la temperatura de la CPU es escasa y no pasa de los 50 grados.
       </p>
     </div>
   </section>
+  <p class="note">Esta página documenta una etapa del proyecto. Consulta <a href="server.html">la organización actual de mi servidor</a> para conocer su evolución.</p>
   </main>
 
-    <footer>
-      <p>2025 Izan · Todo ha sido creado por mí con una pequeña ayuda para solucionar problemas de ChatGPT</p>
-    </footer>
-  
+    <footer class="site-footer container"><p>2025 Izan - Mi portfolio</p><div class="footer-social"><a href="../index.html#proyectos">Todos los proyectos</a><a href="https://github.com/Igq4xyz">GitHub</a></div></footer>
+
   </body>
 </html>
